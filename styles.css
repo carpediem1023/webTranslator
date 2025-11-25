@@ -1,0 +1,43 @@
+/* styles.css */
+
+.immersive-translate-target {
+  display: block; /* Ensure it takes a new line */
+  margin-top: 4px;
+  margin-bottom: 8px;
+  color: #5f6368; /* Grey text */
+  font-size: 0.9em;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f8f9fa; /* Light grey background */
+  border-left: 3px solid #4285f4; /* Blue accent line */
+  padding: 4px 8px;
+  border-radius: 4px;
+  line-height: 1.5;
+}
+
+/* Floating Action Button */
+.immersive-translate-fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  background-color: #4285f4;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.immersive-translate-fab:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  background-color: #3367d6;
+}
+
+.immersive-translate-fab:active {
+  transform: scale(0.95);
+}
